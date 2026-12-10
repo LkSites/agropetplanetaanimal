@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planeta Animal Agropet | Serviços, Loja & Cuidados Pet</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-link">
+                <img src="agropetplanetaanimal.jpg" alt="Logo Planeta Animal Agropet" class="logo-img">
+                <div class="logo-text">
+                    <span>AGROPET</span>
+                    <strong>PLANETA ANIMAL</strong>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#loja" class="nav-link">Loja</a>
+                <a href="#contato" class="nav-link">Contato & Maps</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="admin-trigger-btn" id="open-admin-btn" title="Painel Administrador">
+                    <i class="fas fa-user-shield"></i> <span>Admin</span>
+                </button>
+                <button class="cart-btn" id="open-cart" aria-label="Abrir sacola">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge-tag"><i class="fas fa-globe-americas"></i> @agropetplanetaanimal</span>
+                <h1>Todo o amor e cuidado do mundo na <span>Planeta Animal Agropet</span></h1>
+                <p>Serviços especializados para cães e gatos com direcionamento rápido no WhatsApp, além de rações, petiscos, higiene, acessórios e linha agro/pet selecionada.</p>
+                <div class="hero-buttons">
+                    <a href="#servicos" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Ver Serviços no WhatsApp</a>
+                    <a href="#loja" class="btn btn-outline"><i class="fas fa-store"></i> Ir para a Loja</a>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80" alt="Cães felizes no Planeta Animal Agropet" class="hero-main-img">
+                <div class="floating-badge">
+                    <img src="agropetplanetaanimal.jpg" alt="Selo Planeta Animal Agropet">
+                    <div>
+                        <strong>Planeta Animal</strong>
+                        <span>Agropet • Cães & Gatos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços com Direcionamento para o WhatsApp -->
+    <section id="servicos" class="services section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Atendimento Direto</span>
+                <h2>Nossos Serviços</h2>
+                <p>Clique em qualquer serviço para abrir o WhatsApp com a mensagem pronta e agendar ou tirar dúvidas com nossa equipe.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=600&q=80" alt="Banho e Hidratação">
+                    <div class="service-body">
+                        <h3>Banho & Hidratação</h3>
+                        <p>Banhos cuidadosos com água morna, shampoos adequados para cada pelagem, limpeza de ouvidos e corte de unhas.</p>
+                        <button class="btn btn-secondary whatsapp-service-btn" data-servico="Banho & Hidratação">
+                            <i class="fab fa-whatsapp"></i> Chamar no WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1596492784531-6e6eb5ea9993?auto=format&fit=crop&w=600&q=80" alt="Tosa Higiênica e Geral">
+                    <div class="service-body">
+                        <h3>Tosa Higiênica & Completa</h3>
+                        <p>Tosa na máquina ou na tesoura com manejo gentil, garantindo higiene, frescor e bem-estar para o pet.</p>
+                        <button class="btn btn-secondary whatsapp-service-btn" data-servico="Tosa Higiênica & Completa">
+                            <i class="fab fa-whatsapp"></i> Chamar no WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80" alt="Consultoria Agropet e Cuidados Felinos">
+                    <div class="service-body">
+                        <h3>Orientação Agropet & Felinos</h3>
+                        <p>Ajuda na escolha de rações, suplementos, antipulgas e cuidados específicos para cães, gatos e animais da casa.</p>
+                        <button class="btn btn-secondary whatsapp-service-btn" data-servico="Orientação Agropet & Cuidados">
+                            <i class="fab fa-whatsapp"></i> Chamar no WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=600&q=80" alt="Tele-entrega Agropet">
+                    <div class="service-body">
+                        <h3>Entrega Rápida & Encomendas</h3>
+                        <p>Consulte disponibilidade de rações, sacarias e produtos especiais com atendimento direto pelo WhatsApp.</p>
+                        <button class="btn btn-secondary whatsapp-service-btn" data-servico="Entrega Rápida & Encomendas">
+                            <i class="fab fa-whatsapp"></i> Chamar no WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Loja -->
+    <section id="loja" class="shop section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Vitrine Agropet</span>
+                <h2>Loja Planeta Animal</h2>
+                <p>Filtre por categoria, adicione itens à sacola e finalize seu pedido direto pelo WhatsApp.</p>
+            </div>
+
+            <div class="shop-filters">
+                <button class="filter-btn active" data-category="todos">Todos</button>
+                <button class="filter-btn" data-category="racoes">Rações & Petiscos</button>
+                <button class="filter-btn" data-category="higiene">Higiene & Saúde</button>
+                <button class="filter-btn" data-category="acessorios">Acessórios & Agro</button>
+            </div>
+
+            <div class="products-grid" id="products-grid"></div>
+        </div>
+    </section>
+
+    <!-- Seção Final: Contatos (WhatsApp, Instagram) e Localização Maps -->
+    <section id="contato" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Fale com a Gente</span>
+                <h2>Contatos & Localização</h2>
+                <p>Chame no WhatsApp, acompanhe nosso Instagram ou veja nossa localização no mapa.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-cards">
+                    <a href="https://wa.me/5555999999999?text=Ol%C3%A1%2C%20Planeta%20Animal%20Agropet!%20Vim%20pelo%20site." target="_blank" class="contact-card whatsapp-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h3>WhatsApp</h3>
+                            <p>(55) 99999-9999</p>
+                            <span>Conversar agora no WhatsApp &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="https://instagram.com/agropetplanetaanimal" target="_blank" class="contact-card instagram-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Instagram</h3>
+                            <p>@agropetplanetaanimal</p>
+                            <span>Seguir no Instagram &rarr;</span>
+                        </div>
+                    </a>
+
+                    <div class="contact-card location-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Localização</h3>
+                            <p>Santa Rosa — Rio Grande do Sul, RS</p>
+                            <span>Seg a Sáb: 08h30 às 18h30</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa Google Maps -->
+                <div class="map-box">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56348.78970492089!2d-54.51378745!3d-27.87082665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f934739f7e9c7d%3A0x8c7b7e5b4e2b0d8c!2sSanta%20Rosa%2C%20RS!5e0!3m2!1spt-BR!2sbr!4v1710000000000!5m2!1spt-BR!2sbr"
+                        width="100%"
+                        height="100%"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Localização Planeta Animal Agropet">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container footer-bar">
+            <div class="footer-brand">
+                <img src="agropetplanetaanimal.jpg" alt="Logo Planeta Animal Agropet" class="footer-logo">
+                <div>
+                    <strong>Planeta Animal Agropet</strong>
+                    <span>Cuidado, nutrição e carinho para o seu pet.</span>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <a href="https://wa.me/5555999999999" target="_blank" class="footer-pill wa">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="https://instagram.com/agropetplanetaanimal" target="_blank" class="footer-pill ig">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+                <a href="#contato" class="footer-pill map">
+                    <i class="fas fa-map-marker-alt"></i> Maps
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Planeta Animal Agropet (@agropetplanetaanimal). Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Carrinho Lateral -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Sua Sacola</h3>
+            <button class="close-cart" id="close-cart" aria-label="Fechar sacola">&times;</button>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <strong id="cart-total">R$ 0,00</strong>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkout-btn">
+                <i class="fab fa-whatsapp"></i> Finalizar Pedido no WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Modal de Login / Painel Administrador -->
+    <div class="modal-overlay" id="admin-modal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3><i class="fas fa-user-shield"></i> Painel Administrador — Planeta Animal</h3>
+                <button class="close-modal" id="close-admin-modal" aria-label="Fechar painel">&times;</button>
+            </div>
+
+            <!-- Tela de Login -->
+            <form id="admin-login-form" class="admin-login-form">
+                <p class="login-hint">Acesso administrativo para adicionar, editar ou excluir produtos da loja.</p>
+                <div class="form-group">
+                    <label for="admin-user">Usuário</label>
+                    <input type="text" id="admin-user" placeholder="Digite o usuário" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-pass">Senha</label>
+                    <input type="password" id="admin-pass" placeholder="Digite a senha" required>
+                </div>
+                <p class="login-error" id="login-error"></p>
+                <button type="submit" class="btn btn-primary btn-block">
+                    <i class="fas fa-sign-in-alt"></i> Entrar no Painel
+                </button>
+            </form>
+
+            <!-- Área Gerencial -->
+            <div id="admin-dashboard" class="admin-dashboard" style="display: none;">
+                <div class="admin-top-actions">
+                    <span class="admin-status"><i class="fas fa-check-circle"></i> Logado como <strong>admin</strong></span>
+                    <button type="button" class="btn-reset-demo" id="reset-products-btn">
+                        Restaurar Padrão
+                    </button>
+                    <button type="button" class="btn-logout" id="logout-admin-btn">
+                        <i class="fas fa-sign-out-alt"></i> Sair
+                    </button>
+                </div>
+
+                <!-- Formulário Adicionar / Editar Produto -->
+                <form id="product-form" class="product-form">
+                    <h4 id="product-form-title"><i class="fas fa-plus-circle"></i> Adicionar Novo Produto</h4>
+                    <input type="hidden" id="edit-product-id">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prod-name">Nome do Produto</label>
+                            <input type="text" id="prod-name" placeholder="Ex: Ração Planeta Animal 15kg" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="prod-price">Preço (R$)</label>
+                            <input type="number" step="0.01" min="0.01" id="prod-price" placeholder="149.90" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prod-category">Categoria</label>
+                            <select id="prod-category" required>
+                                <option value="racoes">Rações & Petiscos</option>
+                                <option value="higiene">Higiene & Saúde</option>
+                                <option value="acessorios">Acessórios & Agro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="prod-image">URL da Imagem</label>
+                            <input type="url" id="prod-image" placeholder="https://..." required>
+                        </div>
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-save"></i> Salvar Produto
+                        </button>
+                        <button type="button" class="btn btn-outline" id="cancel-edit-btn" style="display: none;">
+                            Cancelar Edição
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Lista de Produtos -->
+                <div class="admin-products-section">
+                    <h4><i class="fas fa-boxes"></i> Produtos Cadastrados (<span id="admin-prod-count">0</span>)</h4>
+                    <div class="admin-products-list" id="admin-products-list"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
